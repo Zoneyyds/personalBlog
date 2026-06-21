@@ -1,0 +1,25 @@
+/* 内容 */
+.content {
+    background-image: linear-gradient(to right, #f0f0d2, #d3eab8);
+    text-align: center;
+    padding: 20px;
+}
+
+.content h5 {
+    display: block;
+    margin-top: 80px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.content span {
+    display: block;
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.content img {
+    width: 250px;
+}

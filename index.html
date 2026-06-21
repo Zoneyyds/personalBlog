@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>博客首页</title>
+    <!-- 移除../ -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+<!-- 头部 -->
+<nav class="mainwidth nav">
+    <div class="logo">杰的博客</div>
+    <div class="search">
+        <input type="text" class="search-input" placeholder="请输入搜索内容">
+        <button class="search-button">搜索</button>
+    </div>
+    <div class="regist">
+        <!-- 注册页面改为register.html -->
+        还未注册？<a href="register.html">点击注册</a>
+    </div>
+</nav>
+<!-- 主体 -->
+<div class="main mainwidth">
+    <!-- 侧边栏 -->
+    <div class="slider">
+        <div class="headPortrait">
+            <!-- 图片路径去掉../ -->
+            <img src="images/头像.jpg" alt="头像">
+            <h6>哈哈哈哈，笑得就是你...</h6>
+        </div>
+        <h4>导航</h4>
+        <div class="sliderNav">
+            <ul>
+                <!-- 全部英文文件名 -->
+                <li class="active"><a href="index.html" id="nav1">首页</a></li>
+                <li><a href="gallery.html" id="nav2">相册</a></li>
+                <li><a href="music.html" id="nav3">音乐</a></li>
+                <li><a href="message.html" id="nav4">留言</a></li>
+                <li><a href="about.html" id="nav5">关于</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- 正文 -->
+    <div class="content">
+        <!-- 轮播图 -->
+        <div class="slideshow">
+            <div class="slides">
+                <img src="images/轮播图/1.jpg" alt="Image 1">
+                <img src="images/轮播图/2.jpg" alt="Image 2">
+                <img src="images/轮播图/3.jpg" alt="Image 3">
+            </div>
+            <div class="prev-btn">&lt;</div>
+            <div class="next-btn">&gt;</div>
+            <div class="indicator"></div>
+        </div>
+        <!-- 文章 -->
+        <ul>
+            <li>
+                <img src="images/文章/1.jpg" alt="文章1">
+                <!-- 修正拼写 artile → article -->
+                <div class="article">
+                    <!-- java学习=2.html -->
+                    <h3><a href="2.html">学习方法总结</a></h3>
+                    <p><a href="2.html">掌握合适的学习方法，能大幅提升学习效率。先搭建知识框架，分清主次重难点，定期复盘查漏补缺，主动练习输出，拒绝盲目耗时长的无效努力，循序渐进稳步提升自我。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/2.jpg" alt="文章2">
+                <div class="article">
+                    <!-- 高数=3.html -->
+                    <h3><a href="3.html">生活随笔</a></h3>
+                    <p><a href="3.html">生活不必处处攀比，每个人都有自己的节奏与轨迹。接纳平凡日常，珍惜身边细碎温暖，放平心态接纳得失，在平淡日子里慢慢沉淀，认真经营属于自己的小美好。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/3.jpg" alt="文章3">
+                <div class="article">
+                    <!-- javaWeb=1.html -->
+                    <h3><a href="1.html">正确的人生价值</a></h3>
+                    <p><a href="1.html">人生的价值不在于攀比财富与名利，而是坚守本心、善待他人、踏实做事。不断完善自我，承担该有的责任，懂得感恩与包容，活出独属于自己的意义与担当。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/4.jpg" alt="文章4">
+                <div class="article">
+                    <h3><a href="2.html">学习方法总结</a></h3>
+                    <p><a href="2.html">掌握合适的学习方法，能大幅提升学习效率。先搭建知识框架，分清主次重难点，定期复盘查漏补缺，主动练习输出，拒绝盲目耗时长的无效努力，循序渐进稳步提升自我。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/4.jpg" alt="文章5">
+                <div class="article">
+                    <h3><a href="3.html">生活随笔</a></h3>
+                    <p><a href="3.html">生活不必处处攀比，每个人都有自己的节奏与轨迹。接纳平凡日常，珍惜身边细碎温暖，放平心态接纳得失，在平淡日子里慢慢沉淀，认真经营属于自己的小美好。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/5.jpg" alt="文章6">
+                <div class="article">
+                    <h3><a href="1.html">正确的人生价值</a></h3>
+                    <p><a href="1.html">人生的价值不在于攀比财富与名利，而是坚守本心、善待他人、踏实做事。不断完善自我，承担该有的责任，懂得感恩与包容，活出独属于自己的意义与担当。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/5.jpg" alt="文章7">
+                <div class="article">
+                    <h3><a href="2.html">学习方法总结</a></h3>
+                    <p><a href="2.html">掌握合适的学习方法，能大幅提升学习效率。先搭建知识框架，分清主次重难点，定期复盘查漏补缺，主动练习输出，拒绝盲目耗时长的无效努力，循序渐进稳步提升自我。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+            <li>
+                <img src="images/文章/6.jpg" alt="文章8">
+                <div class="article">
+                    <h3><a href="3.html">生活随笔</a></h3>
+                    <p><a href="3.html">生活不必处处攀比，每个人都有自己的节奏与轨迹。接纳平凡日常，珍惜身边细碎温暖，放平心态接纳得失，在平淡日子里慢慢沉淀，认真经营属于自己的小美好。</a>
+                    </p>
+                    <span class="span1">杰</span>
+                    <span class="span2">2026年6月19日</span>
+                    <span class="span3">11条评论</span>
+                </div>
+            </li>
+        </ul>
+        <!-- 分页 -->
+        <nav aria-label="Page navigation example">
+            <ul class="pagination">
+                <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Previous">
+                        <span aria-hidden="true">&laquo;</span>
+                    </a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Next">
+                        <span aria-hidden="true">&raquo;</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!-- 右侧边栏 -->
+    <div class="sliderRight">
+        <!-- 热门文章 -->
+        <div class="hotArticle">
+            <h3>热门文章</h3>
+            <ul>
+                <li>
+                    <a href="2.html"><img src="images/热门文章/p1.webp" alt=""></a>
+                    <a href="2.html" class="articleName">学习方法总结</a>
+                    <span>199</span>
+                </li>
+                <li>
+                    <a href="3.html"><img src="images/热门文章/p2.webp" alt=""></a>
+                    <a href="3.html" class="articleName">生活随笔</a>
+                    <span>189</span>
+                </li>
+                <li>
+                    <a href="1.html"><img src="images/热门文章/p3.webp" alt=""></a>
+                    <a href="1.html" class="articleName">正确的人生价值</a>
+                    <span>179</span>
+                </li>
+                <li>
+                    <a href="2.html"><img src="images/热门文章/p4.webp" alt=""></a>
+                    <a href="2.html" class="articleName">学习方法总结</a>
+                    <span>169</span>
+                </li>
+                <li>
+                    <a href="3.html"><img src="images/热门文章/p5.webp" alt=""></a>
+                    <a href="3.html" class="articleName">生活随笔</a>
+                    <span>100</span>
+                </li>
+            </ul>
+        </div>
+        <!-- 博客信息 -->
+        <div class="blogMsg">
+            <h3>博客信息</h3>
+            <div class="box">
+                <span>文章数目</span><i>16</i>
+                <span>评论数目</span><i>10</i>
+                <span>运行天数</span><i>1天</i>
+                <span>最后活动</span><i>1天前</i>
+            </div>
+        </div>
+        <!-- 标签云 -->
+        <div class="tagCloug">
+            <h3>标签云</h3>
+            <br>
+            <a href="#" class="tag">读书</a>
+            <a href="#" class="tag">java</a>
+            <a href="#" class="tag">mysql</a>
+            <a href="#" class="tag">vue</a>
+            <a href="#" class="tag">HTML</a>
+            <a href="#" class="tag">css</a>
+            <a href="#" class="tag">javascript</a>
+            <a href="#" class="tag">spring</a>
+            <a href="#" class="tag">+</a>
+        </div>
+    </div>
+</div>
+<!-- <script src="js/scorall.js"></script> -->
+<!-- 撒花特效 -->
+<script src="js/flower.js"></script>
+<script src="js/nav.js"></script>
+<!-- 轮播图 -->
+<script src="js/slideshow.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于界面</title>
+    <!-- 修正css路径：删除../ -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/about.css">
+    <style>
+        /* 重置文字变色动画 */
+        @keyframes textRainbow {
+            0% { color: #ff3333; }
+            20% { color: #ff9900; }
+            40% { color: #33cc33; }
+            60% { color: #0099ff; }
+            80% { color: #9933ff; }
+            100% { color: #ff3333; }
+        }
+        .poem-card {
+            background: #ffffff;
+            padding: 50px 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .poem-title {
+            font-size: 40px;
+            font-weight: bold;
+            animation: textRainbow 5s linear infinite;
+            margin-bottom: 12px;
+        }
+        .poem-writer {
+            font-size: 22px;
+            animation: textRainbow 5s linear infinite;
+            margin-bottom: 35px;
+        }
+        .poem-row {
+            font-size: 30px;
+            line-height: 2.4;
+            animation: textRainbow 5s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部 -->
+    <nav class="mainwidth nav">
+        <div class="logo">杰的博客</div>
+        <div class="search">
+            <input type="text" class="search-input" placeholder="请输入搜索内容">
+            <button class="search-button">搜索</button>
+        </div>
+        <!-- 修正：注册.html → register.html 统一英文文件名 -->
+        <div class="regist">
+            还未注册？<a href="register.html">点击注册</a>
+        </div>
+    </nav>
+    <!-- 主体 -->
+    <div class="main mainwidth">
+        <!-- 侧边栏 -->
+        <div class="slider">
+            <div class="headPortrait">
+                <!-- 图片路径删除../ -->
+                <img src="images/头像.jpg" alt="头像">
+                <h6>哈哈哈哈，笑得就是你...</h6>
+            </div>
+            <h4>导航</h4>
+            <div class="sliderNav">
+                <ul>
+                    <!-- 统一替换为英文文件名，去掉./也可以，这里保留./更规范 -->
+                    <li><a href="./index.html" id="nav1">首页</a></li>
+                    <li><a href="./gallery.html" id="nav2">相册</a></li>
+                    <li><a href="./music.html" id="nav3">音乐</a></li>
+                    <li><a href="./message.html" id="nav4">留言</a></li>
+                    <li class="active"><a href="./about.html" id="nav5">关于</a></li>
+                </ul>
+            </div>
+        </div>
+        <!-- 正文（全新唐诗模块） -->
+        <div class="content">
+            <div class="poem-card">
+                <div class="poem-title">静夜思</div>
+                <div class="poem-writer">唐 · 李白</div>
+                <div class="poem-row">床前明月光，疑是地上霜。</div>
+                <div class="poem-row">举头望明月，低头思故乡。</div>
+            </div>
+        </div>
+        <!-- 右侧边栏 -->
+        <div class="sliderRight">
+            <!-- 热门文章 -->
+            <div class="hotArticle">
+                <h3>热门文章</h3>
+                <ul>
+                    <li>
+                        <!-- 图片路径删除../ -->
+                        <a href="2.html"><img src="images/热门文章/p1.webp" alt=""></a>
+                        <!-- 文章统一数字文件名：java学习=2.html -->
+                        <a href="2.html" class="articleName">学习方法总结</a>
+                        <span>199</span>
+                    </li>
+                    <li>
+                        <a href="3.html"><img src="images/热门文章/p2.webp" alt=""></a>
+                        <!-- 如何学好高数=3.html -->
+                        <a href="3.html" class="articleName">生活随笔</a>
+                        <span>189</span>
+                    </li>
+                    <li>
+                        <a href="1.html"><img src="images/热门文章/p3.webp" alt=""></a>
+                        <!-- javaweb=1.html -->
+                        <a href="1.html" class="articleName">正确的人生价值</a>
+                        <span>179</span>
+                    </li>
+                    <li>
+                        <a href="2.html"><img src="images/热门文章/p4.webp" alt=""></a>
+                        <a href="2.html" class="articleName">学习方法总结</a>
+                        <span>169</span>
+                    </li>
+                    <li>
+                        <a href="3.html"><img src="images/热门文章/p5.webp" alt=""></a>
+                        <a href="3.html" class="articleName">生活随笔</a>
+                        <span>100</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- 博客信息 -->
+            <div class="blogMsg">
+                <h3>博客信息</h3>
+                <div class="box">
+                    <span>文章数目</span><i>16</i>
+                    <span>评论数目</span><i>10</i>
+                    <span>运行天数</span><i>1天</i>
+                    <span>最后活动</span><i>1天前</i>
+                </div>
+            </div>
+            <!-- 标签云 -->
+            <div class="tagCloug">
+                <h3>标签云</h3>
+                <br>
+                <a href="#" class="tag">读书</a>
+                <a href="#" class="tag">java</a>
+                <a href="#" class="tag">mysql</a>
+                <a href="#" class="tag">vue</a>
+                <a href="#" class="tag">HTML</a>
+                <a href="#" class="tag">css</a>
+                <a href="#" class="tag">javascript</a>
+                <a href="#" class="tag">spring</a>
+                <a href="#" class="tag">+</a>
+            </div>
+        </div>
+    </div>
+    <!-- <script src="../js/scorall.js"></script> -->
+    <!-- 撒花特效：删除../ -->
+    <script src="js/flower.js"></script>
+    <script src="js/nav.js"></script>
+</body>
+</html>

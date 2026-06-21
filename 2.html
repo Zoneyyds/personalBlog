@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页-文章</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/articleTxt.css">
+    <style>
+        .poem1 {
+            cursor: pointer;
+            transition: color 0.4s ease;
+            color: #c82423;
+        }
+        .poem1.active {
+            color: #1874cd;
+        }
+        .poem2 {
+            cursor: pointer;
+            transition: color 0.4s ease;
+            color: #238b45;
+        }
+        .poem2.active {
+            color: #cd6600;
+        }
+        .poem3 {
+            cursor: pointer;
+            transition: color 0.4s ease;
+            color: #8b2323;
+        }
+        .poem3.active {
+            color: #6a5acd;
+        }
+        .poem4 {
+            cursor: pointer;
+            transition: color 0.4s ease;
+            color: #006400;
+        }
+        .poem4.active {
+            color: #cd00cd;
+        }
+        .poem5 {
+            cursor: pointer;
+            transition: color 0.4s ease;
+            color: #daa520;
+        }
+        .poem5.active {
+            color: #008b8b;
+        }
+        .articleTxt {
+            padding: 8px 15px !important;
+            margin: 0 !important;
+            min-height: auto !important;
+        }
+        .articleTxt h3 {
+            text-align: center;
+            margin: 5px 0 8px !important;
+            font-size: 22px;
+        }
+        .articleTxt > img {
+            display: block;
+            max-width: 70%;
+            margin: 0 auto 10px !important;
+            border-radius: 6px;
+        }
+        .articleTxt p {
+            line-height: 1.75;
+            margin: 6px 0 !important;
+            text-indent: 2em;
+        }
+        .articleTxt h5 {
+            margin: 10px 0 5px !important;
+            font-size: 17px;
+        }
+        .return {
+            margin-bottom: 8px !important;
+        }
+        .content {
+            padding: 5px !important;
+        }
+        .backTop {
+            position: fixed;
+            right: 30px;
+            bottom: 40px;
+            width: 45px;
+            height: 45px;
+            background: #796D6D;
+            color: #fff;
+            text-align: center;
+            line-height: 45px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            display: none;
+            z: 999;
+        }
+        .backTop:hover {
+            background: #FFA07A;
+        }
+    </style>
+</head>
+<body>
+    <nav class="mainwidth nav">
+        <div class="logo">杰的博客</div>
+        <div class="search">
+            <input type="text" class="search-input" placeholder="请输入搜索内容">
+            <button class="search-button">搜索</button>
+        </div>
+        <div class="regist">
+            还未注册？<a href="register.html">点击注册</a>
+        </div>
+    </nav>
+    <div class="main mainwidth">
+        <div class="slider">
+            <div class="headPortrait">
+                <img src="images/头像.jpg" alt="头像">
+                <h6>哈哈哈哈，笑得就是你...</h6>
+            </div>
+            <h4>导航</h4>
+            <div class="sliderNav">
+                <ul>
+                    <li><a href="index.html" id="nav1">首页</a></li>
+                    <li><a href="gallery.html" id="nav2">相册</a></li>
+                    <li><a href="music.html" id="nav3">音乐</a></li>
+                    <li><a href="message.html" id="nav4">留言</a></li>
+                    <li><a href="about.html" id="nav5">关于</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="content">
+            <div class="articleTxt">
+                <div class="return"><a href="index.html">&lt;返回</a></div>
+                <h3>学习方法总结</h3>
+                <img src="images/文章/1.jpg" alt="">
+                <p>
+                    <span class="poem1">“书山有路勤为径，学海无涯苦作舟”</span>，学习从来不存在一蹴而就的捷径，想要稳步提升自我、吃透专业知识，依靠的不只是埋头苦读，更要有章法、有节奏的科学学习思路。盲目耗时长、碎片化零散学习，往往收效甚微；找对方法、规划节奏，方能事半功倍，稳步前行。
+                </p>
+                <h5>一、深耕基础，固本培元</h5>
+                <p>
+                    <span class="poem2">“万丈高楼平地起，千里之行始于足下”</span>，所有高深的知识，都建立在扎实的底层基础之上。很多人急于求成，跳过基础直奔难点，最后漏洞百出、越学越吃力。
+                    学习新知识时，放慢节奏吃透概念原理，不要只浮于表面看懂答案；遇到模糊知识点及时标记复盘，杜绝似懂非懂。基础扎实之后，后续进阶学习才会顺畅轻松，遇到难题也能从容拆解分析。
+                </p>
+                <h5>二、勤思多练，复盘沉淀</h5>
+                <p>
+                    <span class="poem3">“学而不思则罔，思而不学则殆”</span>，只看书不做题，容易眼高手低；只刷题不总结，只会原地重复。
+                    做题不在于数量多少，而在于吃透题型逻辑。整理错题本，归纳易错点、解题思路；定期复盘梳理知识框架，把零散知识点串联成体系，做到举一反三，避免同类错误反复出现，真正做到做一道题、通一类题。
+                </p>
+                <h5>三、规划节奏，循序渐进</h5>
+                <p>
+                    <span class="poem4">“不积跬步无以至千里，不积小流无以成江海”</span>，学习最忌讳三分钟热度、突击赶进度。
+                    制定合理的短期小目标，拆分每日学习任务，劳逸结合、张弛有度。不必攀比他人进度，按照自己的节奏稳步推进，每日微小积累，长期坚持便会形成巨大差距；拒绝拖延，今日事今日毕，杜绝堆积任务。
+                </p>
+                <h5>四、温故知新，循环回顾</h5>
+                <p>
+                    <span class="poem5">“温故而知新，可以为师矣”</span>，人的记忆存在遗忘曲线，学过的内容长期搁置，慢慢就会淡忘。
+                    建立周期性复习计划，每周复盘本周内容，每月梳理月度知识点。反复回顾不是无用重复，而是加深记忆、融会贯通，既能巩固旧知识，也能在复盘过程中生出新理解，打通知识壁垒。
+                </p>
+                <h5>五、放平心态，持之以恒</h5>
+                <p>
+                    <span class="poem1">“宝剑锋从磨砺出，梅花香自苦寒来”</span>，成长本就是漫长且孤独的过程，遇到瓶颈、暂时落后都是常态。
+                    不必因一时挫败自我否定，也不必因短暂进步骄傲浮躁。沉下心坚持深耕，克服浮躁内耗，长期自律坚持，日积月累之下，自然会看到自身明显蜕变，收获属于自己的成长与收获。
+                </p>
+            </div>
+        </div>
+        <div class="sliderRight">
+            <div class="hotArticle">
+                <h3>热门文章</h3>
+                <ul>
+                    <li>
+                        <a href="2.html"><img src="images/热门文章/p1.webp" alt=""></a>
+                        <a href="2.html" class="articleName">学习方法总结</a>
+                        <span>199</span>
+                    </li>
+                    <li>
+                        <a href="3.html"><img src="images/热门文章/p2.webp" alt=""></a>
+                        <a href="3.html" class="articleName">生活随笔</a>
+                        <span>189</span>
+                    </li>
+                    <li>
+                        <a href="1.html"><img src="images/热门文章/p3.webp" alt=""></a>
+                        <a href="1.html" class="articleName">正确的人生价值</a>
+                        <span>179</span>
+                    </li>
+                    <li>
+                        <a href="2.html"><img src="images/热门文章/p4.webp" alt=""></a>
+                        <a href="2.html" class="articleName">学习方法总结</a>
+                        <span>169</span>
+                    </li>
+                    <li>
+                        <a href="3.html"><img src="images/热门文章/p5.webp" alt=""></a>
+                        <a href="3.html" class="articleName">生活随笔</a>
+                        <span>100</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="blogMsg">
+                <h3>博客信息</h3>
+                <div class="box">
+                    <span>文章数目</span><i>16</i>
+                    <span>评论数目</span><i>10</i>
+                    <span>运行天数</span><i>1天</i>
+                    <span>最后活动</span><i>1天前</i>
+                </div>
+            </div>
+            <div class="tagCloug">
+                <h3>标签云</h3>
+                <br>
+                <a href="#" class="tag">读书</a>
+                <a href="#" class="tag">java</a>
+                <a href="#" class="tag">mysql</a>
+                <a href="#" class="tag">vue</a>
+                <a href="#" class="tag">HTML</a>
+                <a href="#" class="tag">css</a>
+                <a href="#" class="tag">javascript</a>
+                <a href="#" class="tag">spring</a>
+                <a href="#" class="tag">+</a>
+            </div>
+        </div>
+    </div>
+    <div class="backTop">↑</div>
+    <script src="js/flower.js"></script>
+    <script src="js/nav.js"></script>
+    <script>
+        const poemElements = document.querySelectorAll('[class^="poem"]');
+        poemElements.forEach(el => {
+            el.addEventListener('click', function () {
+                this.classList.toggle('active');
+            })
+        })
+        const backTop = document.querySelector('.backTop');
+        window.addEventListener('scroll', () => {
+            backTop.style.display = window.scrollY > 300 ? 'block' : 'none';
+        })
+        backTop.onclick = () => window.scrollTo({top:0,behavior:'smooth'});
+    </script>
+</body>
+</html>
